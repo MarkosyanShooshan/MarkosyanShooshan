@@ -21,12 +21,10 @@ I am a backend-focused web developer from Yerevan, Armenia, passionate about bui
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
-**Frontend & Design**
+**Frontend**
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 **Tools & Workflow**
@@ -48,10 +46,10 @@ I am a backend-focused web developer from Yerevan, Armenia, passionate about bui
 
 ---
 
-### 🌱 What I'm Focused On
+### 🌱 Currently Focused On & Learning
 * Building reliable backend architectures and REST APIs with **Python**, **Django**, and **PostgreSQL**
-* Writing clean, well-documented code with clear setup instructions (in English & Armenian)
-* Using AI-assisted development tools effectively for debugging, code review, and optimization
+* Deepening my knowledge of **JavaScript** and UI/UX basics in **Figma**
+* Writing clean, well-documented code and using AI-assisted tools for debugging, code review, and optimization
 
 ---
 
